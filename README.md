@@ -1,6 +1,8 @@
 ### Maher EL HMISSI
 IT systems & software consultant. I like problems where a computer can check every case.
 
+**Website: [maher75017.github.io](https://maher75017.github.io)**, the formula for π, its proof, and a live demo of its convergence.
+
 <a href="https://github.com/Maher75017/new-theorem-1-over-pi-minus-3#figures"><img src="https://raw.githubusercontent.com/Maher75017/new-theorem-1-over-pi-minus-3/main/figures/fig1_generating_function_3d.png" width="560" alt="Relief of the generating function behind the continued fraction for 1/(π−3)"></a>
 
 *The generating function behind my continued fraction for 1/(π−3): its only singularity on the circle |z| = 1/8 is at z = 1/8, and that is where π − 3 comes from. [More figures](https://github.com/Maher75017/new-theorem-1-over-pi-minus-3#figures).*
