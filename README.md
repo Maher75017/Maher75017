@@ -3,7 +3,7 @@ IT systems & software consultant. I like problems where a computer can check eve
 
 **Website: [elhmissi.fr](https://elhmissi.fr)**, the formula for π, its proof, and a live demo of its convergence.
 
-Contact: [contact@elhmissi.fr](mailto:contact@elhmissi.fr)
+Contact: [contact@elhmissi.fr](mailto:contact@elhmissi.fr) · ORCID: [0009-0004-5529-1789](https://orcid.org/0009-0004-5529-1789)
 
 <a href="https://github.com/Maher75017/new-theorem-1-over-pi-minus-3#figures"><img src="https://raw.githubusercontent.com/Maher75017/new-theorem-1-over-pi-minus-3/main/figures/fig1_generating_function_3d.png" width="560" alt="Relief of the generating function behind the continued fraction for 1/(π−3)"></a>
 
